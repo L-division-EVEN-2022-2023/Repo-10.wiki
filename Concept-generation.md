@@ -1,4 +1,4 @@
- A. List of Functions
+#  A. List of Functions
 
 TEAM5 | Functions from User Perspective | Functions from Designer perspective
 -- | -- | --
@@ -10,7 +10,7 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 6 |   | system should turn off the main power supply
 7 |   | system will automatically turn off once the concentration of the gas is normal.
 
-B. Function Tree
+# B. Function Tree
 
 ![WhatsApp Image 2023-05-04 at 23 30 13](https://user-images.githubusercontent.com/130434198/236290245-6542a4f0-c043-487a-ae87-bb125a0acc03.jpg)
 
