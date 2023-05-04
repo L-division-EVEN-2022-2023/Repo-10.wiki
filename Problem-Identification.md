@@ -1,1 +1,2 @@
-sanjana do this
+# PROBLEM DEFINITION
+Design a fixed compact semi automatic LPG gas detector which alerts when LPG is detected. The budget to build the machine should not exceed Rs 5000 and should be less than 2ft X 2ft X2ft in size. The machine should turn on the alerting system at home and also notify the owner on his phone.Once the gas is detected the machine should be able to close the cylinder valve and turn on the exhaust fan.
