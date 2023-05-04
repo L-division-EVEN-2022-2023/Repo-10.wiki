@@ -14,41 +14,14 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 
 ![WhatsApp Image 2023-05-04 at 23 30 13](https://user-images.githubusercontent.com/130434198/236290245-6542a4f0-c043-487a-ae87-bb125a0acc03.jpg)
 
+# C. Morphological Chart
+![image](https://user-images.githubusercontent.com/130434198/236293770-8a144251-1561-4902-8275-848684e216ac.png)
+# D.Generated concepts
+![image](https://user-images.githubusercontent.com/130434198/236295990-81952165-5536-4257-af67-ec352bc7bca8.png)
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-C. Morphological Chart
 
 
 
