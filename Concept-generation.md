@@ -50,30 +50,6 @@ B. Function Tree
 
 C. Morphological Chart
 
-Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
--- | -- | -- | -- | -- | --
-1 | setup sensor | MQ5 | MQ2 | MOX | grove gas sensor
-2 | alarm setup | visual alarm | vibrating alarm | audible alarm | buzzer
-3 | notify user on phone | messages | mail | phone |  
-4 | closing the cylinder valve | servo motor attached directly to valve | gear mechanism | automatic valve replacing the existing valve | existing valve attached to automatic valve
-5 | provision to let the gas out |   |   |   |  
-
-D.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
